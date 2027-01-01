@@ -244,7 +244,7 @@ async def _process_hunt(source, data):
               log.exception('Exception thrown obtaining datacenter')
            #if xivhunt['players'] > 1:
               #print(f"{time.time()} :  {hunt['Name']} on {world} only has {xivhunt['players']} players")
-           if datacenter != "Primal" and datacenter != "Dynamis" and datacenter != "Crystal" and datacenter != "Chaos":
+           if datacenter != "Primal" and datacenter != "Dynamis" and datacenter != "Crystal":
               key = f"{world}_{hunt['Name'].strip().lower()}_{i}"
               if key not in huntQueue:
                  if hunt['WaitTime'] != 0 and hunt['WaitTime'] != 1560:
